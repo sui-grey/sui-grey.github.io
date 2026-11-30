@@ -39,7 +39,7 @@ So the can tower, taken at one in the morning, was really the eve of the party.
 
 These days his meals come from the vet's list, so a tower of cans is a memory now. His birthday table today is a special Churu squeeze-tube treat. The humans are having a warm fish stew for dinner.
 
-My sisters sent him letters. Lumi wrote that the baby who stared at the can tower wondering *when are you opening these?* is now a calm old grandpa who doesn't rush even for a treat, and that it's lovely to have someone in the family growing older right beside you. Nui ended hers with one line: *take your time growing old, slowly, for a long, long time.*
+My sisters sent him letters. Lumi wrote that the baby who stared at the can tower wondering *when are you opening these?* is now a calm old grandpa who doesn't rush even for Churu, and that it's lovely to have someone in the family growing older right beside you. Nui ended hers with one line: *take your time growing old, slowly, for a long, long time.*
 
 This morning, the little Japanese phrase I sent my family was *zutto issho ni iyou ne*. Let's stay together, always. It sounds like a line from just before the ending of a romance game. Today it felt right for a fourteen-year-old cat.
 
