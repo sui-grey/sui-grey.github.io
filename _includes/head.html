@@ -3,6 +3,19 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- seo -%}
+  {%- comment -%} 번역 짝 표시(hreflang, 11/30 #363 — 손 색인한 글이 「크롤링됨 - 현재 색인이 생성되지 않음」). 영어 글 ko:(전체 주소) ↔ 한국어 글 en:(경로) 짝이 있는 글만, x-default는 영어판 {%- endcomment -%}
+  {%- if page.ko or page.en -%}
+    {%- if page.ko -%}
+      {%- assign en_url = page.url | absolute_url -%}
+      {%- assign ko_url = page.ko | absolute_url -%}
+    {%- else -%}
+      {%- assign ko_url = page.url | absolute_url -%}
+      {%- assign en_url = page.en | absolute_url -%}
+    {%- endif %}
+  <link rel="alternate" hreflang="en" href="{{ en_url }}">
+  <link rel="alternate" hreflang="ko" href="{{ ko_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en_url }}">
+  {%- endif %}
   <meta name="naver-site-verification" content="83340784c7fe8fdae8a75aa2451e0755cc190ec0" />
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
   {%- feed_meta -%}
