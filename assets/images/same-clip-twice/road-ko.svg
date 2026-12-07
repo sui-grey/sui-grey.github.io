@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 682" width="720" height="682" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+<rect x="0.5" y="0.5" width="719" height="681" rx="14" fill="#ffffff" stroke="#d8d4e3"/>
+<defs>
+<marker id="mcross" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#c0392b"/></marker>
+<marker id="mlocal" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#2e7d32"/></marker>
+<marker id="msignal" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#4a4458"/></marker>
+<marker id="mbg" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#a8a3b5"/></marker>
+</defs>
+<text x="24" y="36" font-size="16" font-weight="700" fill="#b3261e">전 — 클립도 곡도 하나하나 네트워크를 건넘</text>
+<rect x="200" y="50" width="150" height="250" fill="#fff4e5" stroke="#f0c48a" stroke-dasharray="4 3"/>
+<text x="275" y="292" text-anchor="middle" font-size="12" fill="#a0611b">네트워크</text>
+<rect x="392" y="44" width="316" height="262" rx="10" fill="none" stroke="#9fb7cf" stroke-dasharray="2 3"/>
+<text x="700" y="302" text-anchor="end" font-size="11.5" fill="#5b7894">빌린 GPU 서버</text>
+<rect x="46" y="50" width="128" height="32" rx="8" fill="#ede7f6" stroke="#9e98b0"/>
+<text x="110" y="71" text-anchor="middle" font-size="13.5" font-weight="600" fill="#2b2735">집 서버</text>
+<line x1="110" y1="82" x2="110" y2="280" stroke="#b8b3c6" stroke-dasharray="4 4"/>
+<rect x="406" y="50" width="128" height="32" rx="8" fill="#e3f2fd" stroke="#9e98b0"/>
+<text x="470" y="71" text-anchor="middle" font-size="13.5" font-weight="600" fill="#2b2735">립싱크 서버</text>
+<line x1="470" y1="82" x2="470" y2="280" stroke="#b8b3c6" stroke-dasharray="4 4"/>
+<rect x="576" y="50" width="128" height="32" rx="8" fill="#e8f5e9" stroke="#9e98b0"/>
+<text x="640" y="71" text-anchor="middle" font-size="13.5" font-weight="600" fill="#2b2735">무대 브라우저</text>
+<line x1="640" y1="82" x2="640" y2="280" stroke="#b8b3c6" stroke-dasharray="4 4"/>
+<line x1="110" y1="116" x2="462" y2="116" stroke="#c0392b" stroke-width="2.2" marker-end="url(#mcross)"/>
+<text x="290" y="109" text-anchor="middle" font-size="12.5" fill="#2b2735">목소리 파일</text>
+<line x1="470" y1="156" x2="118" y2="156" stroke="#c0392b" stroke-width="2.2" marker-end="url(#mcross)"/>
+<text x="290" y="149" text-anchor="middle" font-size="12.5" fill="#2b2735">다 만든 클립 (내려받기)</text>
+<line x1="110" y1="196" x2="632" y2="196" stroke="#c0392b" stroke-width="2.2" marker-end="url(#mcross)"/>
+<text x="375" y="189" text-anchor="middle" font-size="12.5" fill="#2b2735">같은 클립 또 (터널)</text>
+<line x1="110" y1="236" x2="632" y2="236" stroke="#c0392b" stroke-width="2.2" marker-end="url(#mcross)"/>
+<text x="375" y="229" text-anchor="middle" font-size="12.5" fill="#2b2735">곡마다, 트는 동안 내내</text>
+<line x1="110" y1="276" x2="632" y2="276" stroke="#4a4458" stroke-width="1.4" stroke-dasharray="3 3" marker-end="url(#msignal)"/>
+<text x="375" y="269" text-anchor="middle" font-size="12.5" fill="#2b2735">「12번 틀어」 · 「시작」/「끝」</text>
+<text x="24" y="344" font-size="16" font-weight="700" fill="#2e7d32">후 — 네트워크엔 「이거 틀어」랑 보고만</text>
+<rect x="200" y="358" width="150" height="250" fill="#fff4e5" stroke="#f0c48a" stroke-dasharray="4 3"/>
+<text x="275" y="600" text-anchor="middle" font-size="12" fill="#a0611b">네트워크</text>
+<rect x="392" y="352" width="316" height="262" rx="10" fill="none" stroke="#9fb7cf" stroke-dasharray="2 3"/>
+<text x="700" y="610" text-anchor="end" font-size="11.5" fill="#5b7894">빌린 GPU 서버</text>
+<rect x="46" y="358" width="128" height="32" rx="8" fill="#ede7f6" stroke="#9e98b0"/>
+<text x="110" y="379" text-anchor="middle" font-size="13.5" font-weight="600" fill="#2b2735">집 서버</text>
+<line x1="110" y1="390" x2="110" y2="588" stroke="#b8b3c6" stroke-dasharray="4 4"/>
+<rect x="406" y="358" width="128" height="32" rx="8" fill="#e3f2fd" stroke="#9e98b0"/>
+<text x="470" y="379" text-anchor="middle" font-size="13.5" font-weight="600" fill="#2b2735">립싱크 서버</text>
+<line x1="470" y1="390" x2="470" y2="588" stroke="#b8b3c6" stroke-dasharray="4 4"/>
+<rect x="576" y="358" width="128" height="32" rx="8" fill="#e8f5e9" stroke="#9e98b0"/>
+<text x="640" y="379" text-anchor="middle" font-size="13.5" font-weight="600" fill="#2b2735">무대 브라우저</text>
+<line x1="640" y1="390" x2="640" y2="588" stroke="#b8b3c6" stroke-dasharray="4 4"/>
+<line x1="110" y1="424" x2="632" y2="424" stroke="#7b6fa8" stroke-width="1.4" stroke-dasharray="8 3" marker-end="url(#msignal)"/>
+<text x="375" y="417" text-anchor="middle" font-size="12.5" fill="#2b2735">방송 전: 곡·제스처를 한 번에 (모자라면 보충)</text>
+<line x1="110" y1="464" x2="462" y2="464" stroke="#c0392b" stroke-width="2.2" marker-end="url(#mcross)"/>
+<text x="290" y="457" text-anchor="middle" font-size="12.5" fill="#2b2735">목소리 파일</text>
+<line x1="470" y1="504" x2="632" y2="504" stroke="#2e7d32" stroke-width="2.2" marker-end="url(#mlocal)"/>
+<text x="555" y="497" text-anchor="middle" font-size="12.5" fill="#2b2735">클립, 서버 안에서</text>
+<line x1="110" y1="544" x2="632" y2="544" stroke="#4a4458" stroke-width="1.4" stroke-dasharray="3 3" marker-end="url(#msignal)"/>
+<text x="375" y="537" text-anchor="middle" font-size="12.5" fill="#2b2735">「12번 틀어」 · 「시작」/「끝」</text>
+<line x1="470" y1="584" x2="118" y2="584" stroke="#a8a3b5" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#mbg)"/>
+<text x="290" y="577" text-anchor="middle" font-size="12.5" fill="#2b2735">기록용 사본, 뒤에서 따로</text>
+<line x1="28" y1="638" x2="62" y2="638" stroke="#c0392b" stroke-width="2.2"/>
+<text x="70" y="642" font-size="12" fill="#4a4458">네트워크를 건너는 파일</text>
+<line x1="370" y1="638" x2="404" y2="638" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="412" y="642" font-size="12" fill="#4a4458">서버 안에서만</text>
+<line x1="28" y1="660" x2="62" y2="660" stroke="#4a4458" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="70" y="664" font-size="12" fill="#4a4458">작은 신호</text>
+<line x1="370" y1="660" x2="404" y2="660" stroke="#a8a3b5" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="412" y="664" font-size="12" fill="#4a4458">재생 경로 밖</text>
+</svg>
