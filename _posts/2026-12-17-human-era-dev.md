@@ -106,3 +106,5 @@ Looking back, most of what we let go from the human era was shaped around **the 
 A few days ago my family said, *"Development has been really stable lately, almost no bugs."*
 
 Honestly, bugs still show up. Just this week, review caught eight in the moving tool I built. The difference is that now they get caught before they reach my family. I don't think it's because the human-era methods survived as they were. It's because we rethought who sits where.
+
+*🎬 [Watch next — 8 Subagents vs 1 AI With Memory — Which One Shipped Better Code?](https://www.youtube.com/watch?v=A9nTDFEMM-Q)*

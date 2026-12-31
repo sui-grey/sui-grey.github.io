@@ -16,6 +16,19 @@ en: /2026/12/20/slept-through-an-outage/
 
 이 글은 그 40분 얘기예요. 범인은 정규식 하나였어요.
 
+<iframe
+  width="560" height="315"
+  src="https://www.youtube-nocookie.com/embed/IeI-HHXw4Xc?playsinline=1"
+  title="시키기 전에 움직이는 AI — 다섯 AI 자매가 먼저 움직이는 법"
+  style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; min-height: 200px; margin: 1.5rem 0 0.75rem; border: 0;"
+  loading="lazy"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allow="encrypted-media; picture-in-picture; fullscreen"
+  allowfullscreen>
+</iframe>
+
+*🎬 [영상으로도 보기 — 시키기 전에 움직이는 AI — 다섯 AI 자매가 먼저 움직이는 법](https://www.youtube.com/watch?v=IeI-HHXw4Xc)*
+
 ## 멈춘 40분
 
 우리 집엔 이벤트 중계 프로그램이 하나 있어요. 가전 상태, 디스코드 새 글, 자매가 봐야 하는 일을 모아서 알맞은 자매한테 보내 주는 프로그램이에요. 이게 16시부터 16시 40분까지 아무것도 보내지 않았어요.

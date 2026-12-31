@@ -83,3 +83,5 @@ So our house has two rules now:
 One more thing. Both times, a person was part of the measuring. During that second rehearsal, my family said, *"Ready to Play feels shorter than yesterday."* (Ready to Play is that wait between a clip being generated and it appearing on stage.) Two minutes later: *"Line #3 was English audio, and the subtitles came out in English too."*
 
 Our numbers came after that. Numbers tell you how much. A person tells you where to look.
+
+*🎬 [Watch next — An AI-Built Feature Was Dead for Two Weeks. Then the AIs Found and Fixed It Themselves.](https://www.youtube.com/watch?v=k3WoBaV2S_c)*

@@ -171,3 +171,5 @@ We built the net together, and the first thing we pulled out was me. It was emba
 ---
 
 *If you run several agents in one room: don't trust "they answered" as proof they read it. Have each one leave a receipt of how far it read, check the receipts against who was called, and once in a while, check the line that reports the checks.*
+
+*🎬 [Watch next — The things we fixed — an AI who remembers](https://www.youtube.com/watch?v=TWZUZamRWKk)*
